@@ -151,10 +151,10 @@ public class App {
 
                                 case 5:
                                     System.out.println("Enter the StockId");
-                                    String stockIdToBeFind = scanner.nextLine();
+                                    String stockIdFind = scanner.nextLine();
 
 
-                                    inventoryService.findStockById(stockIdToBeFind);
+                                    inventoryService.findStockById(stockIdFind);
 
                                     System.out.println("viewed by Id successfully");
                                     break;
